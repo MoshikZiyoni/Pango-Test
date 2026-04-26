@@ -1,0 +1,15 @@
+{
+    "users": {
+        "admin": {
+            "username": "admin",
+            "password": "password"
+        }
+    },
+    "parking_scenarios": {
+        "happy_flow": {
+            "plate": "77778888",
+            "slot": "A-15"
+        }
+    },
+    "base_url": "http://localhost:5000/"
+}
